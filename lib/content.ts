@@ -1,41 +1,41 @@
 export const content = {
-  "en": {
-    "nav": [
+  en: {
+    nav: [
       "Who we work with",
       "Services",
       "What you get",
       "Projects",
-      "Discuss your project"
+      "Discuss your project",
     ],
-    "hero": [
+    hero: [
       "From concept",
       "to completion.",
       "Design, construction and finishing for spaces made for living and business.",
       "Discuss your project",
       "View projects",
       "Complete turnkey services",
-      "Contemporary kitchen with a natural stone island"
+      "Contemporary kitchen with a natural stone island",
     ],
-    "audience": [
+    audience: [
       "Who we work with",
       "Space should",
       "serve your needs.",
       [
         [
           "Private properties",
-          "Homes and apartments where every detail reflects the owners’ way of living."
+          "Homes and apartments where every detail reflects the owners’ way of living.",
         ],
         [
           "Commercial properties",
-          "Functional spaces for businesses, customers and everyday work."
+          "Functional spaces for businesses, customers and everyday work.",
         ],
         [
           "Individual projects",
-          "For clients looking for one partner from the first idea to the finished result."
-        ]
-      ]
+          "For clients looking for one partner from the first idea to the finished result.",
+        ],
+      ],
     ],
-    "services": [
+    services: [
       "What we do",
       "From idea to",
       "realisation.",
@@ -45,35 +45,35 @@ export const content = {
           "Interior & exterior design",
           "Elegant, practical and personalised solutions, from window placement to façade colour.",
           "/images/living-room.jpg",
-          "Contemporary living room"
+          "Contemporary living room",
         ],
         [
           "Construction & finishing",
           "Complete turnkey work with attention to quality and timelines. One partner instead of coordinating multiple contractors.",
           "/images/restoration-work.jpg",
-          "Construction site"
+          "Construction site",
         ],
         [
           "Building restoration",
           "Insulation, preservation and restoration of architectural heritage.",
           "/images/building-exterior.jpg",
-          "Building façade"
+          "Building façade",
         ],
         [
           "Artistic painting & wall decoration",
           "Individual creations that reflect the character and purpose of each space.",
           "/images/decorative-wall.jpg",
-          "Decorative wall finish"
+          "Decorative wall finish",
         ],
         [
           "Windows & doors",
           "Supply and installation of modern solutions focused on durability and safety.",
           "/images/kitchen-stone.jpg",
-          "Contemporary interior"
-        ]
-      ]
+          "Contemporary interior",
+        ],
+      ],
     ],
-    "outcomes": [
+    outcomes: [
       "What you take away",
       "One partner.",
       "The whole process.",
@@ -84,33 +84,33 @@ export const content = {
         "Modern and functional solutions",
         "Attention to quality, timelines and detail",
         "Time saved through one coordinated process",
-        "The option to work together remotely"
-      ]
+        "The option to work together remotely",
+      ],
     ],
-    "process": [
+    process: [
       "What happens next",
       "A clear path",
       "to your project.",
       [
         [
           "Consultation",
-          "We discuss your idea, needs, preferences and the specifics of the property."
+          "We discuss your idea, needs, preferences and the specifics of the property.",
         ],
         [
           "Design",
-          "We develop the concept and visual direction for the future space."
+          "We develop the concept and visual direction for the future space.",
         ],
         [
           "Estimate & planning",
-          "We prepare a preliminary cost estimate and discuss how the work can be organised."
+          "We prepare a preliminary cost estimate and discuss how the work can be organised.",
         ],
         [
           "Execution",
-          "We move into construction, finishing and project completion."
-        ]
-      ]
+          "We move into construction, finishing and project completion.",
+        ],
+      ],
     ],
-    "projects": [
+    projects: [
       "Visual material from the company presentation",
       "Materials.",
       "Spaces.",
@@ -120,41 +120,41 @@ export const content = {
           "Interior with natural stone",
           "Interior",
           "/images/kitchen-stone.jpg",
-          "Kitchen with a natural stone island"
+          "Kitchen with a natural stone island",
         ],
         [
           "Commercial wellness space",
           "Commercial interior",
           "/images/wellness-interior.jpg",
-          "Wellness space interior"
+          "Wellness space interior",
         ],
         [
           "Residential building",
           "Façade",
           "/images/building-exterior.jpg",
-          "Exterior of a residential building"
+          "Exterior of a residential building",
         ],
         [
           "Decorative finish",
           "Interior details",
           "/images/decorative-wall.jpg",
-          "Decorative wall finish and mirror"
+          "Decorative wall finish and mirror",
         ],
         [
           "Spa interior",
           "Commercial interior",
           "/images/spa-project.jpg",
-          "Spa interior with decorative elements"
+          "Spa interior with decorative elements",
         ],
         [
           "Work on site",
           "Construction",
           "/images/restoration-work.jpg",
-          "Construction and restoration work"
-        ]
-      ]
+          "Construction and restoration work",
+        ],
+      ],
     ],
-    "offer": [
+    offer: [
       "For new clients",
       "Start with",
       "a consultation.",
@@ -164,10 +164,10 @@ export const content = {
         "Free consultation with a specialist",
         "Preliminary cost estimate",
         "Basic design sketch",
-        "Preferential terms when starting the project"
-      ]
+        "Preferential terms when starting the project",
+      ],
     ],
-    "contact": [
+    contact: [
       "Your next step",
       "Tell us about",
       "your project.",
@@ -185,65 +185,59 @@ export const content = {
         "Construction & finishing",
         "Restoration",
         "Windows & doors",
-        "Other"
+        "Other",
       ],
       "Tell us about your project",
       "What would you like to achieve? Where is the property located?",
       "Prepare enquiry",
       "Your email application should open with a prepared message. Send it to submit your enquiry.",
       "Selecting “Prepare enquiry” opens an email addressed to the company. This website does not send or store your data.",
-      [
-        "Name",
-        "Email",
-        "Phone",
-        "Project type",
-        "Description"
-      ],
-      "Project enquiry from"
+      ["Name", "Email", "Phone", "Project type", "Description"],
+      "Project enquiry from",
     ],
-    "footer": [
+    footer: [
       "From concept to completion.",
       "Complete solutions for your space.",
-      "Back to top"
-    ]
+      "Back to top",
+    ],
   },
-  "fr": {
-    "nav": [
+  fr: {
+    nav: [
       "Pour qui",
       "Services",
       "Vos avantages",
       "Projets",
-      "Parler de votre projet"
+      "Parler de votre projet",
     ],
-    "hero": [
+    hero: [
       "De l’idée",
       "à la réalisation.",
       "Conception, construction et finitions pour les espaces de vie et de travail.",
       "Parler de votre projet",
       "Voir les projets",
       "Accompagnement complet clé en main",
-      "Cuisine contemporaine avec un îlot en pierre naturelle"
+      "Cuisine contemporaine avec un îlot en pierre naturelle",
     ],
-    "audience": [
+    audience: [
       "Pour qui travaillons-nous ?",
       "Un espace doit",
       "répondre à vos besoins.",
       [
         [
           "Biens résidentiels",
-          "Maisons et appartements où chaque détail correspond au mode de vie de leurs propriétaires."
+          "Maisons et appartements où chaque détail correspond au mode de vie de leurs propriétaires.",
         ],
         [
           "Biens commerciaux",
-          "Des espaces fonctionnels pour les entreprises, leurs clients et les activités quotidiennes."
+          "Des espaces fonctionnels pour les entreprises, leurs clients et les activités quotidiennes.",
         ],
         [
           "Projets personnalisés",
-          "Pour les clients qui recherchent un partenaire unique, de la première idée au résultat final."
-        ]
-      ]
+          "Pour les clients qui recherchent un partenaire unique, de la première idée au résultat final.",
+        ],
+      ],
     ],
-    "services": [
+    services: [
       "Nos activités",
       "De l’idée à",
       "la réalisation.",
@@ -253,35 +247,35 @@ export const content = {
           "Design intérieur et extérieur",
           "Des solutions élégantes, pratiques et personnalisées, de l’emplacement des fenêtres au choix de la couleur de la façade.",
           "/images/living-room.jpg",
-          "Salon contemporain"
+          "Salon contemporain",
         ],
         [
           "Travaux de construction et de finition",
           "Un cycle complet clé en main, avec une attention portée à la qualité et aux délais. Un seul partenaire au lieu de plusieurs entrepreneurs à coordonner.",
           "/images/restoration-work.jpg",
-          "Chantier de construction"
+          "Chantier de construction",
         ],
         [
           "Restauration des bâtiments",
           "Isolation, préservation et restauration du patrimoine architectural.",
           "/images/building-exterior.jpg",
-          "Façade d’un bâtiment"
+          "Façade d’un bâtiment",
         ],
         [
           "Peinture artistique et décoration murale",
           "Des créations personnalisées qui reflètent le caractère et la fonction de chaque espace.",
           "/images/decorative-wall.jpg",
-          "Décoration murale"
+          "Décoration murale",
         ],
         [
           "Fenêtres et portes",
           "Fourniture et installation de solutions modernes axées sur la durabilité et la sécurité.",
           "/images/kitchen-stone.jpg",
-          "Intérieur contemporain"
-        ]
-      ]
+          "Intérieur contemporain",
+        ],
+      ],
     ],
-    "outcomes": [
+    outcomes: [
       "Ce que vous obtenez",
       "Un partenaire.",
       "Tout le processus.",
@@ -292,33 +286,33 @@ export const content = {
         "Des solutions modernes et fonctionnelles",
         "Une attention portée à la qualité, aux délais et aux détails",
         "Un gain de temps grâce à un processus coordonné",
-        "La possibilité de collaborer à distance"
-      ]
+        "La possibilité de collaborer à distance",
+      ],
     ],
-    "process": [
+    process: [
       "Quelles sont les prochaines étapes ?",
       "Un parcours clair",
       "pour votre projet.",
       [
         [
           "Consultation",
-          "Nous échangeons sur votre idée, vos besoins, vos préférences et les caractéristiques du bien."
+          "Nous échangeons sur votre idée, vos besoins, vos préférences et les caractéristiques du bien.",
         ],
         [
           "Conception",
-          "Nous élaborons le concept et la proposition visuelle de votre futur espace."
+          "Nous élaborons le concept et la proposition visuelle de votre futur espace.",
         ],
         [
           "Estimation et planification",
-          "Nous préparons une estimation préliminaire et discutons de l’organisation des travaux."
+          "Nous préparons une estimation préliminaire et discutons de l’organisation des travaux.",
         ],
         [
           "Réalisation",
-          "Nous passons à la construction, aux finitions et à l’achèvement du projet."
-        ]
-      ]
+          "Nous passons à la construction, aux finitions et à l’achèvement du projet.",
+        ],
+      ],
     ],
-    "projects": [
+    projects: [
       "Visuels issus de la présentation de l’entreprise",
       "Matières.",
       "Espaces.",
@@ -328,41 +322,41 @@ export const content = {
           "Intérieur avec pierre naturelle",
           "Intérieur",
           "/images/kitchen-stone.jpg",
-          "Cuisine avec un îlot en pierre naturelle"
+          "Cuisine avec un îlot en pierre naturelle",
         ],
         [
           "Espace wellness commercial",
           "Intérieur commercial",
           "/images/wellness-interior.jpg",
-          "Intérieur d’un espace wellness"
+          "Intérieur d’un espace wellness",
         ],
         [
           "Bâtiment résidentiel",
           "Façade",
           "/images/building-exterior.jpg",
-          "Extérieur d’un bâtiment résidentiel"
+          "Extérieur d’un bâtiment résidentiel",
         ],
         [
           "Finition décorative",
           "Détails intérieurs",
           "/images/decorative-wall.jpg",
-          "Finition murale décorative et miroir"
+          "Finition murale décorative et miroir",
         ],
         [
           "Intérieur de spa",
           "Intérieur commercial",
           "/images/spa-project.jpg",
-          "Intérieur de spa avec éléments décoratifs"
+          "Intérieur de spa avec éléments décoratifs",
         ],
         [
           "Travaux sur chantier",
           "Construction",
           "/images/restoration-work.jpg",
-          "Travaux de construction et de restauration"
-        ]
-      ]
+          "Travaux de construction et de restauration",
+        ],
+      ],
     ],
-    "offer": [
+    offer: [
       "Pour les nouveaux clients",
       "Commencez par",
       "une consultation.",
@@ -372,10 +366,10 @@ export const content = {
         "Consultation gratuite avec un spécialiste",
         "Estimation préliminaire du coût",
         "Croquis de design de base",
-        "Conditions préférentielles au démarrage du projet"
-      ]
+        "Conditions préférentielles au démarrage du projet",
+      ],
     ],
-    "contact": [
+    contact: [
       "Votre prochaine étape",
       "Parlez-nous",
       "de votre projet.",
@@ -393,65 +387,59 @@ export const content = {
         "Construction et finitions",
         "Restauration",
         "Fenêtres et portes",
-        "Autre"
+        "Autre",
       ],
       "Parlez-nous de votre projet",
       "Que souhaitez-vous réaliser ? Où se situe le bien ?",
       "Préparer la demande",
       "Votre application e-mail devrait s’ouvrir avec un message prérempli. Envoyez-le pour transmettre votre demande.",
       "En sélectionnant « Préparer la demande », un e-mail adressé à l’entreprise sera ouvert. Ce site n’envoie ni ne stocke vos données.",
-      [
-        "Nom",
-        "E-mail",
-        "Téléphone",
-        "Type de projet",
-        "Description"
-      ],
-      "Demande de projet de"
+      ["Nom", "E-mail", "Téléphone", "Type de projet", "Description"],
+      "Demande de projet de",
     ],
-    "footer": [
+    footer: [
       "De l’idée à la réalisation.",
       "Des solutions complètes pour votre espace.",
-      "Retour en haut"
-    ]
+      "Retour en haut",
+    ],
   },
-  "nl": {
-    "nav": [
+  nl: {
+    nav: [
       "Voor wie",
       "Diensten",
       "Wat u krijgt",
       "Projecten",
-      "Bespreek uw project"
+      "Bespreek uw project",
     ],
-    "hero": [
+    hero: [
       "Van idee",
       "tot realisatie.",
       "Ontwerp, bouw en afwerking van ruimtes om in te wonen en te werken.",
       "Bespreek uw project",
       "Bekijk projecten",
       "Volledige turnkey dienstverlening",
-      "Moderne keuken met een eiland van natuursteen"
+      "Moderne keuken met een eiland van natuursteen",
     ],
-    "audience": [
+    audience: [
       "Voor wie werken we?",
       "Een ruimte moet",
       "aan uw behoeften voldoen.",
       [
         [
           "Privéwoningen",
-          "Huizen en appartementen waarin elk detail aansluit bij de levensstijl van de bewoners."
+          "Huizen en appartementen waarin elk detail aansluit bij de levensstijl van de bewoners.",
         ],
         [
           "Commercieel vastgoed",
-          "Functionele ruimtes voor bedrijven, klanten en dagelijks werk."
+          "Functionele ruimtes voor bedrijven, klanten en dagelijks werk.",
         ],
         [
           "Projecten op maat",
-          "Voor klanten die één partner zoeken, van het eerste idee tot het afgewerkte resultaat."
-        ]
-      ]
+          "Voor klanten die één partner zoeken, van het eerste idee tot het afgewerkte resultaat.",
+        ],
+      ],
     ],
-    "services": [
+    services: [
       "Wat we doen",
       "Van idee naar",
       "realisatie.",
@@ -461,35 +449,35 @@ export const content = {
           "Interieur- en exterieurontwerp",
           "Elegante, praktische en persoonlijke oplossingen, van de plaatsing van ramen tot de kleurkeuze voor de gevel.",
           "/images/living-room.jpg",
-          "Moderne woonkamer"
+          "Moderne woonkamer",
         ],
         [
           "Bouw- en afwerkingswerken",
           "Een volledig turnkey traject met aandacht voor kwaliteit en planning. Eén partner in plaats van meerdere aannemers te coördineren.",
           "/images/restoration-work.jpg",
-          "Bouwplaats"
+          "Bouwplaats",
         ],
         [
           "Gebouwrestauratie",
           "Isolatie, behoud en herstel van architecturaal erfgoed.",
           "/images/building-exterior.jpg",
-          "Gevel van een gebouw"
+          "Gevel van een gebouw",
         ],
         [
           "Artistiek schilderwerk en wanddecoratie",
           "Unieke creaties die het karakter en de functie van een ruimte weerspiegelen.",
           "/images/decorative-wall.jpg",
-          "Decoratieve wandafwerking"
+          "Decoratieve wandafwerking",
         ],
         [
           "Ramen en deuren",
           "Levering en installatie van moderne oplossingen met aandacht voor duurzaamheid en veiligheid.",
           "/images/kitchen-stone.jpg",
-          "Modern interieur"
-        ]
-      ]
+          "Modern interieur",
+        ],
+      ],
     ],
-    "outcomes": [
+    outcomes: [
       "Wat u eraan overhoudt",
       "Eén partner.",
       "Het volledige traject.",
@@ -500,33 +488,33 @@ export const content = {
         "Moderne en functionele oplossingen",
         "Aandacht voor kwaliteit, planning en details",
         "Tijdwinst dankzij één gecoördineerd proces",
-        "De mogelijkheid om op afstand samen te werken"
-      ]
+        "De mogelijkheid om op afstand samen te werken",
+      ],
     ],
-    "process": [
+    process: [
       "Wat gebeurt er hierna?",
       "Een duidelijk traject",
       "voor uw project.",
       [
         [
           "Kennismaking",
-          "We bespreken uw idee, behoeften, voorkeuren en de kenmerken van het pand."
+          "We bespreken uw idee, behoeften, voorkeuren en de kenmerken van het pand.",
         ],
         [
           "Ontwerp",
-          "We ontwikkelen het concept en de visuele richting voor de toekomstige ruimte."
+          "We ontwikkelen het concept en de visuele richting voor de toekomstige ruimte.",
         ],
         [
           "Raming en planning",
-          "We maken een voorlopige kostenraming en bespreken de organisatie van de werken."
+          "We maken een voorlopige kostenraming en bespreken de organisatie van de werken.",
         ],
         [
           "Uitvoering",
-          "We starten met de bouw, afwerking en afronding van het project."
-        ]
-      ]
+          "We starten met de bouw, afwerking en afronding van het project.",
+        ],
+      ],
     ],
-    "projects": [
+    projects: [
       "Beeldmateriaal uit de bedrijfspresentatie",
       "Materialen.",
       "Ruimtes.",
@@ -536,41 +524,41 @@ export const content = {
           "Interieur met natuursteen",
           "Interieur",
           "/images/kitchen-stone.jpg",
-          "Keuken met een eiland van natuursteen"
+          "Keuken met een eiland van natuursteen",
         ],
         [
           "Commerciële wellnessruimte",
           "Commercieel interieur",
           "/images/wellness-interior.jpg",
-          "Interieur van een wellnessruimte"
+          "Interieur van een wellnessruimte",
         ],
         [
           "Residentieel gebouw",
           "Gevel",
           "/images/building-exterior.jpg",
-          "Buitenzijde van een residentieel gebouw"
+          "Buitenzijde van een residentieel gebouw",
         ],
         [
           "Decoratieve afwerking",
           "Interieurdetails",
           "/images/decorative-wall.jpg",
-          "Decoratieve wandafwerking en spiegel"
+          "Decoratieve wandafwerking en spiegel",
         ],
         [
           "Spa-interieur",
           "Commercieel interieur",
           "/images/spa-project.jpg",
-          "Spa-interieur met decoratieve elementen"
+          "Spa-interieur met decoratieve elementen",
         ],
         [
           "Werken op locatie",
           "Bouw",
           "/images/restoration-work.jpg",
-          "Bouw- en restauratiewerken"
-        ]
-      ]
+          "Bouw- en restauratiewerken",
+        ],
+      ],
     ],
-    "offer": [
+    offer: [
       "Voor nieuwe klanten",
       "Begin met",
       "een kennismaking.",
@@ -580,10 +568,10 @@ export const content = {
         "Gratis gesprek met een specialist",
         "Voorlopige kostenraming",
         "Basisontwerpschets",
-        "Voordelige voorwaarden bij de start van het project"
-      ]
+        "Voordelige voorwaarden bij de start van het project",
+      ],
     ],
-    "contact": [
+    contact: [
       "Uw volgende stap",
       "Vertel ons over",
       "uw project.",
@@ -601,28 +589,24 @@ export const content = {
         "Bouw en afwerking",
         "Restauratie",
         "Ramen en deuren",
-        "Andere"
+        "Andere",
       ],
       "Vertel ons over uw project",
       "Wat wilt u realiseren? Waar bevindt het pand zich?",
       "Aanvraag voorbereiden",
       "Uw e-mailprogramma zou moeten openen met een vooraf ingevuld bericht. Verstuur het om uw aanvraag door te geven.",
       "Door ‘Aanvraag voorbereiden’ te kiezen, opent een e-mail aan het bedrijf. Deze website verzendt of bewaart uw gegevens niet.",
-      [
-        "Naam",
-        "E-mail",
-        "Telefoon",
-        "Projecttype",
-        "Beschrijving"
-      ],
-      "Projectaanvraag van"
+      ["Naam", "E-mail", "Telefoon", "Projecttype", "Beschrijving"],
+      "Projectaanvraag van",
     ],
-    "footer": [
+    footer: [
       "Van idee tot realisatie.",
       "Complete oplossingen voor uw ruimte.",
-      "Terug naar boven"
-    ]
-  }
+      "Terug naar boven",
+    ],
+  },
 } as const;
 export type Locale = keyof typeof content;
-export function isLocale(value: string): value is Locale { return value in content; }
+export function isLocale(value: string): value is Locale {
+  return value in content;
+}

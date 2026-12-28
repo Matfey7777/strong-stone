@@ -1,1 +1,77 @@
-.section{background:#fff}.heading{display:grid;grid-template-columns:.7fr 1.3fr;align-items:start;gap:40px}.heading .sectionTitle{margin:0}.heading em{font-family:var(--serif);font-weight:400}.list{margin-top:100px;border-top:1px solid var(--line)}.item{display:grid;grid-template-columns:70px 1.05fr 1fr 30px;gap:24px;align-items:center;padding:30px 0;border-bottom:1px solid var(--line)}.number{font:500 11px var(--display);color:#898a84}.item h3{font:600 clamp(18px,2vw,25px)/1.2 var(--display);letter-spacing:-.04em;margin:0}.item p{max-width:380px;color:#777873;font-size:13px;line-height:1.7;margin:0}.arrow{font-size:21px;text-align:right;transition:transform .2s}.item:hover .arrow{transform:translate(3px,-3px)}@media(max-width:760px){.heading{grid-template-columns:1fr;gap:24px}.list{margin-top:55px}.item{grid-template-columns:34px 1fr 24px;gap:14px;padding:24px 0}.item h3{font-size:19px}.item p{grid-column:2;grid-row:2}.arrow{grid-column:3;grid-row:1}}
+.section {
+  background: #fff;
+}
+.heading {
+  display: grid;
+  grid-template-columns: 0.7fr 1.3fr;
+  align-items: start;
+  gap: 40px;
+}
+.heading .sectionTitle {
+  margin: 0;
+}
+.heading em {
+  font-family: var(--serif);
+  font-weight: 400;
+}
+.list {
+  margin-top: 100px;
+  border-top: 1px solid var(--line);
+}
+.item {
+  display: grid;
+  grid-template-columns: 70px 1.05fr 1fr 30px;
+  gap: 24px;
+  align-items: center;
+  padding: 30px 0;
+  border-bottom: 1px solid var(--line);
+}
+.number {
+  font: 500 11px var(--display);
+  color: #898a84;
+}
+.item h3 {
+  font: 600 clamp(18px, 2vw, 25px)/1.2 var(--display);
+  letter-spacing: -0.04em;
+  margin: 0;
+}
+.item p {
+  max-width: 380px;
+  color: #777873;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+.arrow {
+  font-size: 21px;
+  text-align: right;
+  transition: transform 0.2s;
+}
+.item:hover .arrow {
+  transform: translate(3px, -3px);
+}
+@media (max-width: 760px) {
+  .heading {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .list {
+    margin-top: 55px;
+  }
+  .item {
+    grid-template-columns: 34px 1fr 24px;
+    gap: 14px;
+    padding: 24px 0;
+  }
+  .item h3 {
+    font-size: 19px;
+  }
+  .item p {
+    grid-column: 2;
+    grid-row: 2;
+  }
+  .arrow {
+    grid-column: 3;
+    grid-row: 1;
+  }
+}
